@@ -1,6 +1,6 @@
 Links zum Artikel:
 
-[ATOM](https://atom.io/) 
+[ATOM, https://atom.io/](https://atom.io/) 
 
 ECMAScript 2015
 http://www.ecma-international.org/ecma-262/6.0/ 
