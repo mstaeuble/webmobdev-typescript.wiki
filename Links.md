@@ -6,7 +6,7 @@
 
 [Electron, https://electron.atom.io/](https://electron.atom.io/)
 
-[JavaScript-Referenz, https://developer.mozilla.org/de/docs/Web/JavaScript/Reference] (https://developer.mozilla.org/de/docs/Web/JavaScript/Reference)
+[JavaScript-Referenz, https://developer.mozilla.org/de/docs/Web/JavaScript/Reference](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference)
 
 [Node.js, https://nodejs.org/en/] (https://nodejs.org/en/)
 
