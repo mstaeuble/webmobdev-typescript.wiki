@@ -8,7 +8,7 @@
 
 [JavaScript-Referenz, https://developer.mozilla.org/de/docs/Web/JavaScript/Reference] (https://developer.mozilla.org/de/docs/Web/JavaScript/Reference)
 
-[Node.js, https://nodejs.org/en/], (https://nodejs.org/en/)
+[Node.js, https://nodejs.org/en/] (https://nodejs.org/en/)
 
 [TypeScript, https://www.typescriptlang.org/](https://www.typescriptlang.org/)
 
