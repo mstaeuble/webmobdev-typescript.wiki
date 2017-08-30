@@ -1,23 +1,19 @@
-Links zum Artikel:
+**Links zum Artikel:**
 
 [ATOM, https://atom.io/](https://atom.io/) 
 
 [ECMAScript 2015, http://www.ecma-international.org/ecma-262/6.0/](http://www.ecma-international.org/ecma-262/6.0/)
 
-JavaScript-Referenz
-https://developer.mozilla.org/de/docs/Web/JavaScript/Reference 
+[Electron, https://electron.atom.io/](https://electron.atom.io/)
 
-Node.js
-https://nodejs.org/en/ 
+[JavaScript-Referenz, https://developer.mozilla.org/de/docs/Web/JavaScript/Reference] (https://developer.mozilla.org/de/docs/Web/JavaScript/Reference)
 
-TypeScript
-https://www.typescriptlang.org/
+[Node.js, https://nodejs.org/en/], (https://nodejs.org/en/)
 
-TypeScript Deep Dive
-https://www.gitbook.com/book/basarat/typescript/details 
+[TypeScript, https://www.typescriptlang.org/](https://www.typescriptlang.org/)
 
-Visual Studio Code
-https://code.visualstudio.com/ 
+[TypeScript Deep Dive, https://www.gitbook.com/book/basarat/typescript/details](https://www.gitbook.com/book/basarat/typescript/details)
 
-WebStorm
-https://www.jetbrains.com/webstorm/ 
+[Visual Studio Code, https://code.visualstudio.com/](https://code.visualstudio.com/)
+
+[WebStorm, https://www.jetbrains.com/webstorm/](https://www.jetbrains.com/webstorm/) 
