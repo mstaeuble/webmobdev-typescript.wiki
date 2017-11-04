@@ -1,6 +1,6 @@
 **Links zu TypeScript:**
 
-Dies ist die Linkliste zur siebenteiligen Serie in der Zeitschrift Web & Mobile Developer von [Twitteraccount von Dr. Markus Stäuble](https://twitter.com/staeuble).
+Dies ist die Linkliste zur siebenteiligen Serie in der Zeitschrift [Web & Mobile Developer](https://www.webundmobile.de/) von [Twitteraccount von Dr. Markus Stäuble](https://twitter.com/staeuble).
 
 * [ATOM, https://atom.io/](https://atom.io/) 
 * [ECMAScript 2015, http://www.ecma-international.org/ecma-262/6.0/](http://www.ecma-international.org/ecma-262/6.0/)
